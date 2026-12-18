@@ -15,4 +15,4 @@ Il se compose de deux onglets regroupant :
 
 ## Premiers pas 
 
-Vous trouverez [ici](https://github.com/edificeio/reference-manual/blob/master/first-steps/index.md) la documentation permettant d'installer une instance locale de l'Open ENT NG.
+Vous trouverez [ici](https://github.com/OPEN-ENT-NG/reference-manual/blob/master/first-steps/index.md) la documentation permettant d'installer une instance locale de l'Open ENT NG.
